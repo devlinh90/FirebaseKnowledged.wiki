@@ -1,0 +1,1 @@
+Firebase can make a good chat application and more
