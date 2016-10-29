@@ -1,4 +1,4 @@
-# Sidebar
+`code`# Sidebar
 * [Home](http://google.com)
 
 ## Environments
