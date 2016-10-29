@@ -4,8 +4,8 @@
 ## Environments
 * [Window](http://google.com)
 1. A
-2. B
-3. C
+1. B
+1. C
 <br>
 * [Linux](http://google.com)
 <br>
