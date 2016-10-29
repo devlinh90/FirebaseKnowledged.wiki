@@ -1,5 +1,5 @@
 # Sidebar
-[Home](http://google.com)
+* [Home](http://google.com)
 
 ## Environments
 * [Window](http://google.com)
